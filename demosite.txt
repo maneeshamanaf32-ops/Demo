@@ -328,7 +328,7 @@
     <footer>
 
         <p>
-            © 2026 Fashion Hub | Contact: fashionhub@gmail.com
+            © 2026 Fashion Hub | Contact: fashionhub567@gmail.com
         </p>
 
     </footer>
